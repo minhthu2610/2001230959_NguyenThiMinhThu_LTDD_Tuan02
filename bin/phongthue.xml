@@ -1,0 +1,35 @@
+<phongthues>
+  <phong type="A">
+    <ma>A001</ma>
+    <songuoi>4</songuoi>
+    <sodien>30</sodien>
+    <sonuoc>10</sonuoc>
+    <songuoithan>2</songuoithan>
+  </phong>
+
+  <phong type="A">
+    <ma>A002</ma>
+    <songuoi>6</songuoi>
+    <sodien>45</sodien>
+    <sonuoc>20</sonuoc>
+    <songuoithan>4</songuoithan>
+  </phong>
+
+  <phong type="B">
+    <ma>B001</ma>
+    <songuoi>4</songuoi>
+    <sodien>50</sodien>
+    <sonuoc>20</sonuoc>
+    <giatui>32</giatui>
+    <somay>4</somay>
+  </phong>
+
+  <phong type="B">
+    <ma>B002</ma>
+    <songuoi>2</songuoi>
+    <sodien>30</sodien>
+    <sonuoc>40</sonuoc>
+    <giatui>20</giatui>
+    <somay>2</somay>
+  </phong>
+</phongthues>
